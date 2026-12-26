@@ -1,13 +1,12 @@
-# HomeHub
-
+## Project Description
 HomeHub is a smart home automation project.
-
-## Features
-- Smart home device management
-- User-friendly dashboard
-- Home automation interface
 
 ## Team Members
 - T Bhagavathi
 - Gahana
-- gouthamkrishna
+- gouthamkrishna7373
+
+## Project Features
+- Smart device management
+- Home automation dashboard
+- User-friendly interface
